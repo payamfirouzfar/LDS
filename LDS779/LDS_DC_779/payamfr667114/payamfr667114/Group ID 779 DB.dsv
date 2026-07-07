@@ -1,0 +1,305 @@
+﻿<DataSourceView xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="68cf56e8-3d25-4aa8-98d7-c2fea9081ac6" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Group ID 779 DB</ID>
+  <Name>Group ID 779 DB</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:CurrentLayout</Name>
+      <Value>_ALL_TABLES_</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:NameMatchingCriteria</Name>
+      <Value>1</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:SchemaRestriction</Name>
+      <Value></Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:RetrieveRelationships</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:Layouts</Name>
+      <Value>
+        <Layouts xmlns="">
+          <Diagram>
+            <Name>_ALL_TABLES_</Name>
+            <DiagramLayout />
+            <ShowRelationshipNames>False</ShowRelationshipNames>
+            <UseDiagramDefaultLayout>True</UseDiagramDefaultLayout>
+            <DiagramViewPortLeft>0</DiagramViewPortLeft>
+            <DiagramViewPortTop>0</DiagramViewPortTop>
+            <DiagramBoundingLeft>0</DiagramBoundingLeft>
+            <DiagramBoundingTop>0</DiagramBoundingTop>
+            <DiagramZoom>100</DiagramZoom>
+          </Diagram>
+        </Layouts>
+      </Value>
+    </Annotation>
+  </Annotations>
+  <DataSourceID>Group ID 779 DB</DataSourceID>
+  <Schema>
+    <xs:schema id="Group_x0020_ID_x0020_779_x0020_DB" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop">
+      <xs:element name="Group_x0020_ID_x0020_779_x0020_DB" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:design-time-name="995ee1b3-3660-426a-a04a-ee65a1f58fac">
+        <xs:complexType>
+          <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element name="Group_ID_779_computer_sales" msprop:design-time-name="6632c501-1884-4d46-ae05-4082821333c6" msprop:DbTableName="computer_sales" msprop:FriendlyName="computer_sales" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="sale_id" msprop:design-time-name="cd259f79-61a6-4a55-a196-b302c8259273" msprop:DbColumnName="sale_id" msprop:FriendlyName="sale_id" type="xs:int" />
+                  <xs:element name="ram_sales_currency" msprop:design-time-name="9db1c5c8-3b2f-484b-8924-9b1cc5261827" msprop:DbColumnName="ram_sales_currency" msprop:FriendlyName="ram_sales_currency" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="cpu_sales_currency" msprop:design-time-name="87ad6543-4c21-4040-a4d6-6f04a3a5c7e2" msprop:DbColumnName="cpu_sales_currency" msprop:FriendlyName="cpu_sales_currency" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="gpu_sales_currency" msprop:design-time-name="f14fc52d-be3b-4a52-8b29-8ddb45d54e71" msprop:DbColumnName="gpu_sales_currency" msprop:FriendlyName="gpu_sales_currency" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="ram_sales_usd" msprop:design-time-name="a35b0a83-7238-4837-a1ea-157a540db21e" msprop:DbColumnName="ram_sales_usd" msprop:FriendlyName="ram_sales_usd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="cpu_sales_usd" msprop:design-time-name="97012615-4d32-4ead-94fe-83624843d8fb" msprop:DbColumnName="cpu_sales_usd" msprop:FriendlyName="cpu_sales_usd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="gpu_sales_usd" msprop:design-time-name="fe5a8e87-7279-48b5-bfff-ed3cd06542e6" msprop:DbColumnName="gpu_sales_usd" msprop:FriendlyName="gpu_sales_usd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="sales_usd" msprop:design-time-name="1f9c7a1e-92f2-4af4-b85a-72fbe5c697f7" msprop:DbColumnName="sales_usd" msprop:FriendlyName="sales_usd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="total_sales_usd" msprop:design-time-name="6661b2d8-251d-40a9-8f1e-32bbf3ab6be7" msprop:DbColumnName="total_sales_usd" msprop:FriendlyName="total_sales_usd" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="time_id" msprop:design-time-name="54016392-58ca-4813-a432-0b7fb623311c" msprop:DbColumnName="time_id" msprop:FriendlyName="time_id" type="xs:int" minOccurs="0" />
+                  <xs:element name="gpu_id" msprop:design-time-name="8a661cb5-be2b-4387-801e-81ba486ed8d0" msprop:DbColumnName="gpu_id" msprop:FriendlyName="gpu_id" type="xs:int" minOccurs="0" />
+                  <xs:element name="cpu_id" msprop:design-time-name="bfdcfc5b-1edf-49ec-8174-5a78947148ff" msprop:DbColumnName="cpu_id" msprop:FriendlyName="cpu_id" type="xs:int" minOccurs="0" />
+                  <xs:element name="ram_id" msprop:design-time-name="8993ade0-339b-44b4-92ed-a6e0f574d788" msprop:DbColumnName="ram_id" msprop:FriendlyName="ram_id" type="xs:int" minOccurs="0" />
+                  <xs:element name="geo_id" msprop:design-time-name="040945f7-112f-46e9-8e92-e769777e935b" msprop:DbColumnName="geo_id" msprop:FriendlyName="geo_id" type="xs:int" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_779_df_cpu" msprop:design-time-name="5dc2cfd0-5020-4284-9c94-f4613c44cc76" msprop:DbTableName="df_cpu" msprop:FriendlyName="df_cpu" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="cpu_id" msprop:design-time-name="2e2852c7-a6b2-4108-92ea-0c2d1aa70365" msprop:DbColumnName="cpu_id" msprop:FriendlyName="cpu_id" type="xs:int" />
+                  <xs:element name="cpu_vendor_name" msprop:design-time-name="e3e87409-d0f5-4729-8570-dbbdf9647e6f" msprop:DbColumnName="cpu_vendor_name" msprop:FriendlyName="cpu_vendor_name" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="500" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cpu_brand" msprop:design-time-name="1e1a09b0-f558-47f2-9c5e-810f69063339" msprop:DbColumnName="cpu_brand" msprop:FriendlyName="cpu_brand" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cpu_series" msprop:design-time-name="94c6f0ba-7778-4ceb-be6e-23999b0cacae" msprop:DbColumnName="cpu_series" msprop:FriendlyName="cpu_series" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cpu_name" msprop:design-time-name="f4c7fa0c-67a0-47e2-b463-2b7612a3fd01" msprop:DbColumnName="cpu_name" msprop:FriendlyName="cpu_name" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1000" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="cpu_n_cores" msprop:design-time-name="bf508065-4719-40af-bd6a-52181aeed9df" msprop:DbColumnName="cpu_n_cores" msprop:FriendlyName="cpu_n_cores" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="cpu_socket" msprop:design-time-name="4956079b-6695-4d85-99e1-d49826415057" msprop:DbColumnName="cpu_socket" msprop:FriendlyName="cpu_socket" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="500" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_779_df_geography" msprop:design-time-name="7516f4f7-e30b-4b21-a20f-a8bd8924352c" msprop:DbTableName="df_geography" msprop:FriendlyName="df_geography" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="geo_id" msprop:design-time-name="00ec50ad-a883-445c-9ba6-7e0b1bdbbb13" msprop:DbColumnName="geo_id" msprop:FriendlyName="geo_id" type="xs:int" />
+                  <xs:element name="continent" msprop:design-time-name="fd91a169-b5f3-4188-8d46-97c2f48593ad" msprop:DbColumnName="continent" msprop:FriendlyName="continent" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="country" msprop:design-time-name="865f854c-8a17-4448-aa74-386105a4d9e6" msprop:DbColumnName="country" msprop:FriendlyName="country" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="region" msprop:design-time-name="6777c69c-3bbc-416f-924b-a94a81e6257a" msprop:DbColumnName="region" msprop:FriendlyName="region" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1000" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="currency" msprop:design-time-name="d8a39bef-129f-494d-af3a-0896d4e130db" msprop:DbColumnName="currency" msprop:FriendlyName="currency" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_779_df_gpu" msprop:design-time-name="e85289a7-4f27-4442-a001-b32c2c5fb1d6" msprop:DbTableName="df_gpu" msprop:FriendlyName="df_gpu" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="gpu_id" msprop:design-time-name="d44eb19c-b544-4e24-a2eb-73f020d848b2" msprop:DbColumnName="gpu_id" msprop:FriendlyName="gpu_id" type="xs:int" />
+                  <xs:element name="gpu_vendor_name" msprop:design-time-name="ff25033b-4c35-4424-906f-23ecc5477821" msprop:DbColumnName="gpu_vendor_name" msprop:FriendlyName="gpu_vendor_name" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="gpu_brand" msprop:design-time-name="f1478a0f-bf2d-4e4e-89d3-08bb5a50ce98" msprop:DbColumnName="gpu_brand" msprop:FriendlyName="gpu_brand" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="gpu_processor_manufacturer" msprop:design-time-name="bbf0aaa4-2f4e-4e51-82b0-d41f3b3f1331" msprop:DbColumnName="gpu_processor_manufacturer" msprop:FriendlyName="gpu_processor_manufacturer" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="gpu_memory" msprop:design-time-name="1274dd7f-0023-4f74-a986-7818fbb19d0b" msprop:DbColumnName="gpu_memory" msprop:FriendlyName="gpu_memory" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="gpu_memory_type" msprop:design-time-name="1aae6af2-6d7a-47fc-a287-407c729be89a" msprop:DbColumnName="gpu_memory_type" msprop:FriendlyName="gpu_memory_type" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="500" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_779_df_ram" msprop:design-time-name="bccd7441-d499-4c8e-a619-8059c961a040" msprop:DbTableName="df_ram" msprop:FriendlyName="df_ram" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="ram_id" msprop:design-time-name="ab0e721c-427b-4a79-9ab4-a46544a6dda2" msprop:DbColumnName="ram_id" msprop:FriendlyName="ram_id" type="xs:int" />
+                  <xs:element name="ram_vendor_name" msprop:design-time-name="fe755b86-b2e7-4909-8e70-85a5e90664e2" msprop:DbColumnName="ram_vendor_name" msprop:FriendlyName="ram_vendor_name" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ram_brand" msprop:design-time-name="358a6c46-844f-4a2f-ac3b-20b4bc48a112" msprop:DbColumnName="ram_brand" msprop:FriendlyName="ram_brand" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ram_name" msprop:design-time-name="3cde2ee2-ffac-46e0-b793-8d27f0858736" msprop:DbColumnName="ram_name" msprop:FriendlyName="ram_name" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="1000" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ram_size" msprop:design-time-name="73ae2d4b-074d-445a-a48f-d81121afa0ee" msprop:DbColumnName="ram_size" msprop:FriendlyName="ram_size" type="xs:decimal" minOccurs="0" />
+                  <xs:element name="ram_type" msprop:design-time-name="d606f7cd-1ad2-4600-ae03-1b992cb0c3a4" msprop:DbColumnName="ram_type" msprop:FriendlyName="ram_type" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="255" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="ram_clock" msprop:design-time-name="ba1465b0-585b-4dc8-8150-c697011b8928" msprop:DbColumnName="ram_clock" msprop:FriendlyName="ram_clock" type="xs:decimal" minOccurs="0" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element name="Group_ID_779_df_time" msprop:design-time-name="2018973e-6bf1-441b-978c-e50cbd30b277" msprop:DbTableName="df_time" msprop:FriendlyName="df_time" msprop:DbSchemaName="Group_ID_779" msprop:TableType="Table">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element name="time_id" msprop:design-time-name="6bac9caf-9fe8-4361-bfea-2031c459a579" msprop:DbColumnName="time_id" msprop:FriendlyName="time_id" type="xs:int" />
+                  <xs:element name="day" msprop:design-time-name="809bf6f8-66a3-409c-a2dc-2cd4e4e9ade0" msprop:DbColumnName="day" msprop:FriendlyName="day" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="month" msprop:design-time-name="6b34d485-5f5f-4500-8f4c-782993ae8f79" msprop:DbColumnName="month" msprop:FriendlyName="month" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="year" msprop:design-time-name="0085b157-37ad-4e91-bbdf-51ed501166a5" msprop:DbColumnName="year" msprop:FriendlyName="year" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="week" msprop:design-time-name="652dcf22-b781-479d-980a-34dbed6859f7" msprop:DbColumnName="week" msprop:FriendlyName="week" type="xs:int" minOccurs="0" />
+                  <xs:element name="quarter" msprop:design-time-name="9ba93e51-7f22-42f4-9030-40c14735c1e4" msprop:DbColumnName="quarter" msprop:FriendlyName="quarter" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="10" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                  <xs:element name="day_of_week" msprop:design-time-name="210f85a8-3ff1-4526-ac64-af4f6f735240" msprop:DbColumnName="day_of_week" msprop:FriendlyName="day_of_week" minOccurs="0">
+                    <xs:simpleType>
+                      <xs:restriction base="xs:string">
+                        <xs:maxLength value="12" />
+                      </xs:restriction>
+                    </xs:simpleType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:choice>
+        </xs:complexType>
+        <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_computer_sales" />
+          <xs:field xpath="sale_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_779_df_cpu_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_df_cpu" />
+          <xs:field xpath="cpu_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_779_df_geography_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_df_geography" />
+          <xs:field xpath="geo_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_779_df_gpu_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_df_gpu" />
+          <xs:field xpath="gpu_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_779_df_ram_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_df_ram" />
+          <xs:field xpath="ram_id" />
+        </xs:unique>
+        <xs:unique name="Group_ID_779_df_time_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+          <xs:selector xpath=".//Group_ID_779_df_time" />
+          <xs:field xpath="time_id" />
+        </xs:unique>
+      </xs:element>
+      <xs:annotation>
+        <xs:appinfo>
+          <msdata:Relationship name="computer_sales-df_time" msdata:parent="Group_ID_779_df_time" msdata:child="Group_ID_779_computer_sales" msdata:parentkey="time_id" msdata:childkey="time_id" />
+          <msdata:Relationship name="computer_sales-df_gpu" msdata:parent="Group_ID_779_df_gpu" msdata:child="Group_ID_779_computer_sales" msdata:parentkey="gpu_id" msdata:childkey="gpu_id" />
+          <msdata:Relationship name="computer_sales-df_cpu" msdata:parent="Group_ID_779_df_cpu" msdata:child="Group_ID_779_computer_sales" msdata:parentkey="cpu_id" msdata:childkey="cpu_id" />
+          <msdata:Relationship name="computer_sales-df_ram" msdata:parent="Group_ID_779_df_ram" msdata:child="Group_ID_779_computer_sales" msdata:parentkey="ram_id" msdata:childkey="ram_id" />
+          <msdata:Relationship name="computer_sales-df_geography" msdata:parent="Group_ID_779_df_geography" msdata:child="Group_ID_779_computer_sales" msdata:parentkey="geo_id" msdata:childkey="geo_id" />
+        </xs:appinfo>
+      </xs:annotation>
+    </xs:schema>
+    <Group_x0020_ID_x0020_779_x0020_DB xmlns="" />
+  </Schema>
+</DataSourceView>

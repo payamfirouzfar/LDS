@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.34729.46
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "Integration Services Project7", "Integration Services Project7\Integration Services Project7.dtproj", "{054F9D8E-5D8C-4F1B-9D63-FA174C59612B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{054F9D8E-5D8C-4F1B-9D63-FA174C59612B}.Development|Default.ActiveCfg = Development
+		{054F9D8E-5D8C-4F1B-9D63-FA174C59612B}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D7F9F9BB-C3E2-464E-9FAE-C2F93FED5F36}
+	EndGlobalSection
+EndGlobal

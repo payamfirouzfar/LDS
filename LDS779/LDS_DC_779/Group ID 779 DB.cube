@@ -1,0 +1,680 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="2fafb875-2482-4f8e-a090-89b227b44a4a" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Group ID 779 DB</ID>
+  <Name>Group ID 779 DB</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="4ef8e5de-27da-4c01-8f3e-a22884ccba34">
+      <ID>Df Time</ID>
+      <Name>Df Time</Name>
+      <DimensionID>Df Time</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="b9596b10-f16c-4907-b240-102d8783fefa">
+          <AttributeID>Time Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7fc60010-2793-45cc-811e-0e6264ad7fbc">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ec63879a-b062-44fd-918c-b00e1e003a7c">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="49c9421f-7efb-44d3-b416-4340cd211097">
+          <AttributeID>Day</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="532b2f18-1b24-48ca-badb-10db256e3d92">
+          <AttributeID>Week</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="87e66d38-5ba6-41a3-975b-d7a266b43846">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="58683e31-6e0e-4860-a455-6a07ec0770b9">
+          <AttributeID>Day Of Week</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="2280bbd7-8397-45c9-9ea6-7d1c1a8205b4">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="d31a178d-340b-48e9-afa7-257e29e14c11">
+      <ID>Df Gpu</ID>
+      <Name>Df Gpu</Name>
+      <DimensionID>Df Gpu</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8c963596-c0e8-4ef3-9835-b7b5fad27a37">
+          <AttributeID>Gpu Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c891b080-8df9-4f01-87ed-df830b29c2fd">
+          <AttributeID>Gpu Brand</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="449abfb4-e6e9-4933-b9b7-2bd07f35b0e6">
+          <AttributeID>Gpu Vendor Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8f970fe5-5873-4d37-bb62-cb839a2ae943">
+          <AttributeID>Gpu Processor Manufacturer</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c8ab9e96-d190-4269-ab32-ec8bae8fc644">
+          <AttributeID>Gpu Memory</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="ef2c70ae-90d1-427f-ba6a-e3b06269ddc1">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="7a1e93ea-c88c-41e0-9fd7-05daeac8c674">
+      <ID>Df Cpu</ID>
+      <Name>Df Cpu</Name>
+      <DimensionID>Df Cpu</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="d0f3b4fe-3cac-41d5-8ced-0ce37ace3659">
+          <AttributeID>Cpu Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="76c86fca-f859-4915-8b01-0faf82cdcd02">
+          <AttributeID>Cpu Brand</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9689e5f4-76c4-4662-8089-00a6b7cab7de">
+          <AttributeID>Cpu Vendor Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d6083067-f489-4889-924e-210f51287cda">
+          <AttributeID>Cpu Series</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d00702e8-b12b-4c81-bdc0-63ae087abe37">
+          <AttributeID>Cpu Name</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="359b5100-e4b0-44bb-8d60-fdd8f5d8f6fa">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="079d7b9a-85df-43cd-b665-4bb0b82f42ec">
+      <ID>Df Ram</ID>
+      <Name>Df Ram</Name>
+      <DimensionID>Df Ram</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ed46543c-80c6-4b53-8c6d-f1572d16fd39">
+          <AttributeID>Ram Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7bf01992-5242-472f-b05b-2b10a4dbbffe">
+          <AttributeID>Ram Brand</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="262bef08-90f6-4cfe-98f5-51ff5eae133c">
+          <AttributeID>Ram Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e13e6651-1550-4aeb-b9d5-d2301ed53f90">
+          <AttributeID>Ram Size</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="f26a2699-85ab-417a-a2bb-6764e7bd5199">
+          <AttributeID>Ram Vendor Name</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="7f068cba-38fa-4532-bd24-2a71e362b64e">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="ae780054-b5b9-4a7c-b5bf-b4c340ef77b4">
+      <ID>Df Geography</ID>
+      <Name>Df Geography</Name>
+      <DimensionID>Df Geography</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="a3fec8ee-e186-48ac-ad48-cff637a59541">
+          <AttributeID>Geo Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cf39f2b9-57b1-4ba8-a446-a6893b6eacc3">
+          <AttributeID>Continent</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e0f1bff8-30a8-4a99-b0d8-3eab540676ab">
+          <AttributeID>Country</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1ed6db17-f69f-4e06-a437-76f496cf7eaa">
+          <AttributeID>Region</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="739d5c2d-8635-4fb8-a2db-a4ad92258562">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="cd096db4-6fe1-4d2c-8144-3deaff45a20d">
+      <ID>Computer Sales</ID>
+      <Name>Computer Sales</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="814f9ab0-f507-40bb-96ef-d8155c80031f">
+          <ID>Ram Sales Currency</ID>
+          <Name>Ram Sales Currency</Name>
+          <Source dwd:design-time-name="6278871f-ad85-4ab0-bb76-af8d9c141954">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="7ab4cc16-d29e-4cb8-9309-2fd06c46b9a8">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>ram_sales_currency</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2f658bcf-4b57-4e16-9b29-a02891f1a241">
+          <ID>Cpu Sales Currency</ID>
+          <Name>Cpu Sales Currency</Name>
+          <Source dwd:design-time-name="0f73f7c1-405e-46fa-b43d-bd6ac73849ec">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2f7c5023-e2d7-402f-a20b-eaf09364e6ec">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>cpu_sales_currency</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c271778f-8666-4937-84b9-f5fe97499443">
+          <ID>Gpu Sales Currency</ID>
+          <Name>Gpu Sales Currency</Name>
+          <Source dwd:design-time-name="544b82e5-1791-4dc3-bfd9-70bc0e5a532e">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2b7e01b1-7246-4d85-b8e4-00e957d03cf7">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>gpu_sales_currency</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="a5eb646e-7d1a-4537-a91a-61de73066ecf">
+          <ID>Ram Sales Usd</ID>
+          <Name>Ram Sales Usd</Name>
+          <Source dwd:design-time-name="8e888516-a115-4b60-9668-46e0851279f3">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="e92c126a-0d64-4d5d-bf80-edb9a2b0be49">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>ram_sales_usd</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="80aaf4bf-4e06-4da7-b205-adf35f48aade">
+          <ID>Cpu Sales Usd</ID>
+          <Name>Cpu Sales Usd</Name>
+          <Source dwd:design-time-name="1df38294-440a-4a74-b44b-6acb890b5028">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="939b4a98-86f0-4960-bff0-8df0429bebf3">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>cpu_sales_usd</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="78ce82f5-2ab1-4e1b-ade9-1eea41e439b3">
+          <ID>Gpu Sales Usd</ID>
+          <Name>Gpu Sales Usd</Name>
+          <Source dwd:design-time-name="e4007f1b-5773-461f-989e-7d7064f1dda2">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f372ad13-bb48-4194-ac08-07815194b2ee">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>gpu_sales_usd</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="49a9e6c6-0744-4b60-98c7-06a264bea450">
+          <ID>Sales Usd</ID>
+          <Name>Sales Usd</Name>
+          <Source dwd:design-time-name="e59f7400-5608-4dc3-a155-ee85d8430724">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="362d6b60-f24c-42c5-bc29-0da04020fcb7">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>sales_usd</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c8c0d170-d61c-49ef-b0fa-b447ae806084">
+          <ID>Total Sales Usd</ID>
+          <Name>Total Sales Usd</Name>
+          <Source dwd:design-time-name="ae5b0f94-ee59-4d96-aa6d-0b41882e399f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="19c05ff1-aac5-422d-8284-6a4cd44ed088">
+              <TableID>Group_ID_779_computer_sales</TableID>
+              <ColumnID>total_sales_usd</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="37253a7c-68ab-4db0-bc70-863fa1ba7ea6">
+          <ID>Computer Sales Count</ID>
+          <Name>Computer Sales Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="d67f66a4-4915-417b-a186-914711d936fb">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="9edaebb0-5bef-4158-b8a3-f40d6200be18">
+              <TableID>Group_ID_779_computer_sales</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4bec02a2-5e4c-41b8-be15-007b5e5621be">
+          <CubeDimensionID>Df Time</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="bdb37bd2-9539-4055-bafc-9a734f7511e5">
+              <AttributeID>Time Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="73f4cac6-fddc-43dc-a410-0e99f5a6a416">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="25c008f9-f668-46a2-8206-68650c3503a9">
+                    <TableID>Group_ID_779_computer_sales</TableID>
+                    <ColumnID>time_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="13b4519d-a708-4f75-a9eb-3aafc3383392">
+          <CubeDimensionID>Df Gpu</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c203c065-1c00-435a-be66-8a7ebf34b1bf">
+              <AttributeID>Gpu Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8c516ada-77e2-4bcf-94b4-9ad85517e969">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="fbb74112-8d7e-47ab-a154-4eaa3e41c90f">
+                    <TableID>Group_ID_779_computer_sales</TableID>
+                    <ColumnID>gpu_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="36f99163-04cc-4fef-bb45-45b1d27ccc37">
+          <CubeDimensionID>Df Cpu</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f0653731-93eb-410a-b87a-5d2f8236222b">
+              <AttributeID>Cpu Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e133331a-6223-451e-b8dd-9c35b2589802">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="7fe641cf-94af-4268-ab0a-3021e17b7eff">
+                    <TableID>Group_ID_779_computer_sales</TableID>
+                    <ColumnID>cpu_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="4e05f02c-2ee9-4c32-bff8-99f1de1f119b">
+          <CubeDimensionID>Df Ram</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="fe512976-2c5e-4af5-810d-31119ee17a07">
+              <AttributeID>Ram Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9f9848c4-c1c6-454d-8bd5-de0c9d11e529">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e3e26f20-ce56-44b2-b4bc-cc984ea60806">
+                    <TableID>Group_ID_779_computer_sales</TableID>
+                    <ColumnID>ram_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="0dc32ebe-5543-4827-8f87-db4685f7056c">
+          <CubeDimensionID>Df Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="efd19110-395e-405a-a8f1-63116cdc65af">
+              <AttributeID>Geo Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6f3d7404-ffd7-4aec-bb82-1c39288e8467">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3e066729-a3f6-4677-9cd4-51c04a45686c">
+                    <TableID>Group_ID_779_computer_sales</TableID>
+                    <ColumnID>geo_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="790dc023-2f93-403e-88ae-0cb90e93ec7f">
+      <ID>Df Cpu</ID>
+      <Name>Df Cpu</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="c7e2e53c-7718-4522-917c-fa328693e402">
+          <ID>Cpu n Cores</ID>
+          <Name>Cpu n Cores</Name>
+          <Source dwd:design-time-name="67dd75a5-3ce4-49ab-9d61-1bcfc7152296">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="45ec7ecf-4d33-4055-91f0-f276fbad940a">
+              <TableID>Group_ID_779_df_cpu</TableID>
+              <ColumnID>cpu_n_cores</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="08f54f24-3715-48a0-939d-3ada14d9ab42">
+          <ID>Df Cpu Count</ID>
+          <Name>Df Cpu Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="c34c771a-5461-439e-97fb-6cef03f3ee96">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="9e55db4e-b17e-487c-871f-70f28bf2722b">
+              <TableID>Group_ID_779_df_cpu</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="c9bca01b-e381-4b4b-a8e6-3f30365e3785">
+          <CubeDimensionID>Df Cpu</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="dd699d2e-c3c2-4edf-b64d-438be4bc5204">
+              <AttributeID>Cpu Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c6c78fcc-5f37-47c6-895a-b57a9d1bba67">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8b7b5720-c898-4ce0-b1ac-a8167387b8ae">
+                    <TableID>Group_ID_779_df_cpu</TableID>
+                    <ColumnID>cpu_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="003345e7-8bd5-40ee-b3a2-704d445fa74e">
+      <ID>Df Geography</ID>
+      <Name>Df Geography</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="dbcbac06-cf60-4048-826f-8145c0a172e6">
+          <ID>Df Geography Count</ID>
+          <Name>Df Geography Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="208d3752-fe92-4c29-b0d8-e563098f14d6">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="a0d47044-d3e5-4fdf-b5b2-545b35b09100">
+              <TableID>Group_ID_779_df_geography</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="8ab211f6-7766-4d1f-89c4-ac53ea3ad21f">
+          <CubeDimensionID>Df Geography</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9e8d166f-75fc-4210-a10d-cb82df72e17b">
+              <AttributeID>Geo Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a94b18bb-55a7-4af0-8659-bb7c0a29eb72">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6ac30e8c-1f1e-490c-a46b-c1e6c5b6d312">
+                    <TableID>Group_ID_779_df_geography</TableID>
+                    <ColumnID>geo_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="1fe1ad97-5741-4e3c-8429-ed48d4e950fe">
+      <ID>Df Ram</ID>
+      <Name>Df Ram</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="3c5fbc30-4452-4450-a141-c5c72f4c3ede">
+          <ID>Ram Size</ID>
+          <Name>Ram Size</Name>
+          <Source dwd:design-time-name="f1ebd5bb-2291-4416-bd26-ead1ba455cc0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2546e0ea-b950-4a0a-a34e-e60c279980b2">
+              <TableID>Group_ID_779_df_ram</TableID>
+              <ColumnID>ram_size</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="facc3934-a6c4-4d35-b85f-46383890c1f7">
+          <ID>Ram Clock</ID>
+          <Name>Ram Clock</Name>
+          <Source dwd:design-time-name="b94811f0-4360-4354-b50d-53c2e6b40752">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="85b2967e-52dc-4fb9-ac50-3820255f2f18">
+              <TableID>Group_ID_779_df_ram</TableID>
+              <ColumnID>ram_clock</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cc074668-281c-4ad3-a0ae-390cae2009eb">
+          <ID>Df Ram Count</ID>
+          <Name>Df Ram Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="6dd13e25-a09f-48d3-aa42-bbf540920759">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="3b0407b1-31e1-4f2e-b113-f761b7d1c235">
+              <TableID>Group_ID_779_df_ram</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="0fd82a79-5faf-44e9-a93d-231191011519">
+          <CubeDimensionID>Df Ram</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f6e7349e-2646-43fa-b11f-d1414d26456e">
+              <AttributeID>Ram Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="0efbf67b-9be4-42c0-b3ff-faea2105ffef">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="f3924350-2e67-47a8-ab3e-fdc089a69a51">
+                    <TableID>Group_ID_779_df_ram</TableID>
+                    <ColumnID>ram_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="862a1c70-6721-454a-a94f-0b7ef712c298">
+      <ID>Df Gpu</ID>
+      <Name>Df Gpu</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="780b1d9a-ada2-42fe-b7b8-27f792f00450">
+          <ID>Gpu Memory</ID>
+          <Name>Gpu Memory</Name>
+          <Source dwd:design-time-name="53de4578-d54a-4ffa-9bc7-1fb6b842653a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6cc3fba5-7b14-46d2-abfe-a83450350cb2">
+              <TableID>Group_ID_779_df_gpu</TableID>
+              <ColumnID>gpu_memory</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="76fe2729-b1b9-46d4-b253-38576a7479f7">
+          <ID>Df Gpu Count</ID>
+          <Name>Df Gpu Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="5329a3c9-67f8-4d6d-8f33-469d8c5ae4e1">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="8f71472c-4061-4f2f-8803-b8aee5726fcb">
+              <TableID>Group_ID_779_df_gpu</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="addf138e-0866-4450-8373-aec3262f1c3a">
+          <CubeDimensionID>Df Gpu</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="10607922-8cf3-48c4-927a-29edd40bcc5e">
+              <AttributeID>Gpu Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="06da2f8f-5edd-4c04-b2f8-7ea3d707a718">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="dfe9e1c0-be30-4ce9-a24b-249f933a8d0c">
+                    <TableID>Group_ID_779_df_gpu</TableID>
+                    <ColumnID>gpu_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="1b923f0a-d609-40d2-8e25-e514e11bf508">
+      <ID>Df Time</ID>
+      <Name>Df Time</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="6d408c86-5ae1-44bc-9e1c-572a1ab28076">
+          <ID>Week</ID>
+          <Name>Week</Name>
+          <Source dwd:design-time-name="e9d8bc58-6d5d-4731-b72a-c06b69a24fe1">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3f238ddc-b4b7-4372-b64d-fc09a84acfd3">
+              <TableID>Group_ID_779_df_time</TableID>
+              <ColumnID>week</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="aa99b2a4-9117-408d-b335-ba2387ad189e">
+          <ID>Df Time Count</ID>
+          <Name>Df Time Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="d36b7fc1-6139-4554-8dfe-435bd412f293">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="978cea11-f565-46fc-b2bb-92d135761ba7">
+              <TableID>Group_ID_779_df_time</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="3881f529-b1b4-4ff3-981d-32b61b3cc612">
+          <CubeDimensionID>Df Time</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="dc8c8c43-e1c7-4d48-b987-a8de37cf9b98">
+              <AttributeID>Time Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9d7154ea-bbf8-4467-b660-606ae305c0ce">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="4fab36b4-a9e4-4347-b1a5-6ad445d21300">
+                    <TableID>Group_ID_779_df_time</TableID>
+                    <ColumnID>time_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="51dcfa3d-f79b-4fb0-bf69-3a701c74912b">
+    <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+  </Source>
+</Cube>

@@ -1,0 +1,125 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="a9576375-d39a-4bf1-8df6-72d11a55c595" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Group ID 779 DB</ID>
+  <MeasureGroups>
+    <MeasureGroup>
+      <ID>Computer Sales</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="d90a3b3d-3418-4586-829a-ab8fda7792aa">
+          <ID>Computer Sales</ID>
+          <Name>Computer Sales</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="9326b67d-fd33-4cd5-bdc9-e45c729409a6">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_computer_sales</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Df Cpu</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="87769285-c3a3-4031-8a25-2022b6bfdcd9">
+          <ID>Df Cpu</ID>
+          <Name>Df Cpu</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="91be0f61-121e-4996-903d-b0e1ad64b1ab">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_df_cpu</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Df Geography</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="71d7c632-c4d0-41be-bb85-7e5a37940d39">
+          <ID>Df Geography</ID>
+          <Name>Df Geography</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="f6c91984-970a-496b-b33f-cf841adb4467">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_df_geography</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Df Ram</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="82145736-282a-4732-a566-22f03dc7cbb0">
+          <ID>Df Ram</ID>
+          <Name>Df Ram</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="e23d5c9a-e6fe-4856-87c9-0867251cbb42">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_df_ram</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Df Gpu</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="75065afe-933b-46d3-9565-bc19aeb1523e">
+          <ID>Df Gpu</ID>
+          <Name>Df Gpu</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="29c3f5ca-7e21-47e5-b573-1b6b7143e6a7">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_df_gpu</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+    <MeasureGroup>
+      <ID>Df Time</ID>
+      <Partitions>
+        <Partition dwd:design-time-name="f9264bca-dfba-4644-80c0-e7c17d448258">
+          <ID>Df Time</ID>
+          <Name>Df Time</Name>
+          <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+          <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+          <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+          <State>Unprocessed</State>
+          <Source xsi:type="DsvTableBinding" dwd:design-time-name="753f741c-590c-4d92-9598-3c44d4ba0f56">
+            <DataSourceViewID>Group ID 779 DB</DataSourceViewID>
+            <TableID>Group_ID_779_df_time</TableID>
+          </Source>
+          <StorageMode>Molap</StorageMode>
+          <CurrentStorageMode>Molap</CurrentStorageMode>
+          <ProcessingMode>Regular</ProcessingMode>
+        </Partition>
+      </Partitions>
+    </MeasureGroup>
+  </MeasureGroups>
+</Cube>
