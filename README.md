@@ -1,5 +1,10 @@
 # Computer-Sales Data Warehouse Project
 
+<p align="center">
+  <img src="https://payamfirouzfar.github.io/assets/data-warehouse-pipeline.svg" alt="LDS custom 3D project illustration" width="100%" />
+</p>
+
+
 This repository contains a university data-warehousing project built around computer-sales data. It combines data preparation in Python with Microsoft SQL Server Integration Services, SQL Server Analysis Services, and Power BI artifacts.
 
 ## What the project contains
